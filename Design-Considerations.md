@@ -17,7 +17,7 @@ Aesthetics
  - I need to make it look realistic and not have a lot of different types of color's which make it look ugly.
 
 Functionality
- - I need to make it functional.
+ - I need to make it work and functional especially the shooting animation and reloading animation.
 
 Usability
- - It should be easy to use, easy to see which gun you have. 
+ - It should be easy to use, easy to see that you are shooting or reloading.
