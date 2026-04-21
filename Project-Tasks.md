@@ -3,8 +3,8 @@ Welcome to the Patel-game-asset wiki!
 Must
  - Reload animation
  - Shooting animation
- - AK-12 Model
- - Fully colour
+ - AK-12 Main model like the grip and muzzle and scope.
+ - Fully coloured
 
 Should
  - Eye catching details to the AK-12
