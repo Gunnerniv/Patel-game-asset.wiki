@@ -21,3 +21,4 @@ Functionality
 
 Usability
  - It should be easy to use, easy to see that you are shooting or reloading.
+ - I won't copy another image fully and make it my own unique AK-12 that i FULLY made myself.
