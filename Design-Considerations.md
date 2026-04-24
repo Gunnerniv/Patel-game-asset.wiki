@@ -8,8 +8,8 @@
 
 # Requirements
 
- - The gun needs to have a shooting animation.
- - The gun needs a reload animation.
+ - The gun needs to have a shooting animation where when the gun shoots the gun will go a little backwards because of recoil.
+ - The gun needs to look like a gun or it just wont look like a gun.
  
 # Implications
 
