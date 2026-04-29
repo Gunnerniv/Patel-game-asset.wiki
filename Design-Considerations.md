@@ -10,10 +10,10 @@
 
  - The gun needs to have a shooting animation where when the gun shoots the gun will go a little backwards because of recoil.
  - The gun needs to look like a gun or it just wont look like a gun.
- - The gun needs to have a barrel.
- - The gun needs to have a trigger.
- - There needs to be a bullet.
- - There needs to be a magazine.
+ - The gun needs to have a barrel which is round and can fit the size of the bullet.
+ - The gun needs to have a trigger to shoot the bullets. 
+ - There needs to be a bullet. The bullet needs to be long, round and a yellowish goldish color.
+ - There needs to be a magazine. It needs to have a bend to look more realistic.
  
 # Implications
 
